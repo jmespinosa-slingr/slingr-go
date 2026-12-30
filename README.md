@@ -6,7 +6,7 @@ Slingr App.
 ## Installation
 
 ```
-go get github.com/espinosajuanma/slingr-go@latest
+go get github.com/jmespinosa-slingr/slingr-go@latest
 ```
 
 ## Usage
@@ -19,7 +19,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/espinosajuanma/slingr-go"
+	"github.com/jmespinosa-slingr/slingr-go"
 )
 
 func main() {

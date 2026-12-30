@@ -1,3 +1,3 @@
-module github.com/espinosajuanma/slingr-go
+module github.com/jmespinosa-slingr/slingr-go
 
 go 1.18
